@@ -2,32 +2,62 @@
 <html lang="en">
     <head>
         <title>Sahil's Resume</title>
-        <link rel="stylesheet" href="styles.css">
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
     </head>
-    <body>
-        <div class= "header" style = "text-align: center;">
+    <style>
+        .bg {
+            background-color: rgb(219, 219, 219);
+            background-size: ;
+        }
+
+        .bebas-neue-regular {
+        font-family: "Bebas Neue", sans-serif;
+        font-weight: 400;
+        font-style: normal;
+        }
+
+
+        .roboto-Font {
+        font-family: "Roboto", sans-serif;
+        font-optical-sizing: auto;
+        font-weight: 400;
+        font-style: normal;
+        }
+        a:link{
+            color: black;
+        }
+        p.small {
+            line-height: 0;
+        }
+    </style>
+    <body style = "margin:20px">
+        <div class= "bg" style = "text-align: center;">
             <h1 class="bebas-neue-regular">Sahil Deedar</h1>
-            <p class ="roboto-Font">SahilDedar1@gmail.com</p>
         </div>
         <div>
             <p class ="roboto-Font" style = "text-align: center;">A student learning Computer Science. Previously worked as a Video Editor, Motion Designer and Graphic Designer.</p>
         </div>
-        <div>
-            <h2 class ="roboto-Font"> Education </h2>
-            <p class ="roboto-Font"> <b>Cambridge Assessment Internation Education:</b> Ordinary level and Advanced Level</p>
+        <div class = "roboto-Font">
+            <h2> Education </h2>
+            <p> <b>Cambridge Assessment International Education:</b></p>
+                <ul>
+                    <li>Ordinary level</li>
+                    <li>Advanced Level</li>
+                </ul>
         </div>
         <div>
-        <h2 class ="roboto-Font"> Certificates </h2>
+        <h2 class ="roboto-Font"><b>Certificates:</b></h2>
             <p>
-                <a href="https://certificates.cs50.io/371ff39e-e519-4c19-b118-9d6cabcb4fd8.pdf?size=letter" class ="roboto-Font">Harvard's CS50</a>
-            </p>
+                <ol>
+                    <li><a href="https://certificates.cs50.io/371ff39e-e519-4c19-b118-9d6cabcb4fd8.pdf?size=letter" class ="roboto-Font"><b>Harvard's CS50</b></a></li>
+                </ol>
+        </p>
         </div>
         </body>
-        <footer style = "text-align: center;" class ="roboto-Font">
-            <p>github.com/SahilDeedar</p>
+        <footer style = "text-align: center; padding:1px;" class ="roboto-Font bg">
+            <p ><img src="github icon.png" alt="Github icon" width="30" style = "padding:1px;"> github.com/SahilDeedar</p>
+            <p ><img src="mail icon.png" alt="Mail icon" width="20" class="small"> SahilDedar1@gmail.com</p>
         </footer>
-    </body>
 </html>
